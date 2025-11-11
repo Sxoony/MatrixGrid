@@ -16,8 +16,8 @@ This project creates a 5x5 matrix populated with sequential numbers (1-5) and di
   - System (Console I/O)
 
 ## How to Run (Local)
-1. **Clone:** `git clone https://github.com/Sxoony/Matrix-Pattern-Generator.git`
-2. **Navigate:** `cd Matrix-Pattern-Generator`
+1. **Clone:** `git clone https://github.com/Sxoony/MatrixGrid.git`
+2. **Navigate:** `cd MatrixGrid`
 3. **Setup:**
    - Open the solution in Visual Studio 2022 or later
    - Or open in Visual Studio Code with C# extension
